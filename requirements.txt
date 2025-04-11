@@ -82,7 +82,7 @@ langchain-core==0.3.43
 langchain-ollama==0.2.3
 langchain-text-splitters==0.3.6
 langsmith==0.3.13
-litellm==1.60.2
+litellm==1.61.15
 loguru==0.7.3
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
